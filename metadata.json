@@ -1,0 +1,6 @@
+{
+  "name": "Chicago Treasure Map",
+  "description": "Interactive vintage treasure map of Chicago with custom plotted locations and grid coordinates relative to State and Madison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
